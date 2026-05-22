@@ -2,17 +2,13 @@
 
 **Scala • ZIO • Quantitative Finance**
 
-Building [zio-nn](https://github.com/szekai/zio-nn) — a neural network library for ZIO.
+Building [zio-nn](https://github.com/szekai/zio-nn) — a neural network library for ZIO. Docs at [szekai.github.io/zio-nn](https://szekai.github.io/zio-nn/).
 
 ## Projects
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [zio-nn](https://github.com/szekai/zio-nn) | Neural Network Library for ZIO | Scala 3, ZIO, DJL, DL4J |
-
-## Writing
-
-- [Guardian-Trainee Architecture](https://github.com/szekai/zio-nn) — tradition + deep learning for financial signals
+| Project | Description | Stack | Docs |
+|---------|-------------|-------|------|
+| [zio-nn](https://github.com/szekai/zio-nn) | Neural Network Library for ZIO | Scala 3, ZIO, DJL, DL4J | [site](https://szekai.github.io/zio-nn/) |
 
 ## Contact
 
